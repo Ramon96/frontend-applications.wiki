@@ -1,4 +1,3 @@
-# Logboek
 In dit logboek houdt ik bij wat ik elke dag gedaan heb. Ik heb het kort over de obstakels als ik die tegen gekomen ben en heb het over mijn nieuwe bevindingen.
 
 ## Maandag 14/10
