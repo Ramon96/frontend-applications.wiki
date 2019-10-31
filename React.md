@@ -27,9 +27,10 @@ De voordelen die React dus biedt zijn
 * Word goed ondersteund
 * SEO Vriendelijk
 * Momenteel veel vraag naar
+* Het is makkelijk om je project te starten met React ( npx create-react-app )
+* Het is makkelijk om je project te builden 
  
 De nadelen van React
-* Het kost net even wat meer werk om een project op te zetten dan met normale HTML, JavaScript en CSS
 * React bestaat over 10 jaar misschien niet meer.
 * Kost wat tijd om erin te komen.
 * Als je React leert, dan leer je React en geen Javascript. ( Als je Javascript vaardigheden scherp zijn kan je gemakkelijker andere frameworks leren )
