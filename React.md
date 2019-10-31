@@ -4,7 +4,7 @@ Een framework is een voorgeschreven collectie van javascript die een programmeur
 
 
 ### Components
-Het mooie van React is dat je component based kan werken. Dit houdt in dat je je code in losse stukken kan verdelen. Je kan de logica onderscheiden met wat er gerenderd moet worden. 
+Het mooie van React is dat je component based kan werken. Dit houdt in dat je je code in losse stukken kan verdelen. Je kan de logica onderscheiden met wat er gerenderd moet worden. Ook kan je dankzij components gemakkelijk je code hergebruiken. 
 
 ### Virtual Dom
 React maakt dan ook gebruik van Virtuele Dom. Dit houdt in dat er alleen gerenderd wordt wat er in de browser veranderd is (In plaats dat alles opnieuw gerenderd word.) 
@@ -26,10 +26,10 @@ De voordelen die React dus biedt zijn
 * Je kan je componenten makkelijk hergebruiken
 * Word goed ondersteund
 * SEO Vriendelijk
-* 
+* Momenteel veel vraag naar
  
 De nadelen van React
 * Het kost net even wat meer werk om een project op te zetten dan met normale HTML, JavaScript en CSS
 * React bestaat over 10 jaar misschien niet meer.
 * Kost wat tijd om erin te komen.
-* Als je React leert, dan leer je React en geen Javascript. 
+* Als je React leert, dan leer je React en geen Javascript. ( Als je Javascript vaardigheden scherp zijn kan je gemakkelijker andere frameworks leren )
