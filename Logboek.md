@@ -11,3 +11,8 @@ Ik heb alle benodigdheden van React geinstalleerd en een crash course gevolgd. M
 
 ## Dinsdag 29/10
 Na ziekte, en een herfst vakantie weer de draad opgepakt. Ik heb me bezig gehouden met het opnieuw opfrissen met de dingen die ik in de React crash course heb geleerd. Verder ben ik bezig geweest met het bijwerken van mijn Github Readme en Wiki.
+
+
+## Woensdag 30/10
+Vandaag was een productieve dag. Met de hulp van Thomas is het me gelukt om de data te verkrijgen van het museum en om deze data in mijn project in de html te genereren. Ik heb er ook gelijk voor gezorgd dat mijn project gelijk onderverdeeld word in verschillende componenten zodat ik dit later niet alsnog moet refactoren.
+Ook link ik al door naar verschillende pagina's met behulp van react-router-dom. 
