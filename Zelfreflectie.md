@@ -5,6 +5,9 @@ Al met al, wat vind ik er zelf van?
 
 Ik ben niet tevreden met het eindresultaat, ik denk dat ik er normaal gesproken meer uit zou kunnen halen, Maar ben ik wel tevreden met wat ik geleerd heb. Ik heb wel ontzettend veel nieuwe dingen geleerd en dat kan ik voor altijd in m'n zak steken. 
 
+Ben ik ontevreden met wat ik heb gedaan?
+Nee dat zou ik niet zeggen, Ik heb een hoop geleerd over Frameworks en React. En heb samen met me Team een leuke een leerzame 2 weken gehad.
+
 
 ## Dingen waar ik tegen aan liep. 
 ### Props
@@ -28,6 +31,16 @@ Hier liep ik op vast, ik probeerde namelijk de variabel vanuit een functie aan t
 De oplossing was eigenlijk makkelijk dan ik had gedacht. 
 Ik kan namelijk een andere lifecycle aanroepen. bijvoorbeeld `ComponentDidUpdate()` Die snapt de context van Hallo wel.
 
-
-
+## Strategie
+Ik werkte aan dit project in doelen. Mijn strategie is dan ook om van doel naar doel te werken. Zo wist ik altijd waar mijn prioriteit was.
+Dit zijn doelen als:
+- [x] Sparql Query kunnen outputten in een console.log
+- [x] Spaql Query kunnen outputten in de Html
+- [x] React Router Opzetten
+- [x] Een werkende Canvas board
+- [ ] Een goeie beschrijving uit Spaql halen
+- [ ] Uitgewerkte Homepagina
+- [ ] Elke pagina mooi gestyled
+- [ ] Een galerij
+- [ ] De mogelijkheid om je tekening op te kunnen slaan
 
