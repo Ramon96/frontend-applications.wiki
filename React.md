@@ -34,3 +34,27 @@ De nadelen van React
 * React bestaat over 10 jaar misschien niet meer.
 * Kost wat tijd om erin te komen.
 * Als je React leert, dan leer je React en geen Javascript. ( Als je Javascript vaardigheden scherp zijn kan je gemakkelijker andere frameworks leren )
+
+# Het Framwork Discussie
+op 31/10 hebben we met de klas een discussie gehad over frameworks
+Er zijn een aantal intressante punten naar boven gekomen.
+
+We waren er met z'n alle in de klas er mee eens dat Framworks het werk sneller maakt dan normaal. 
+Maar elke Framework wil je op een ander moment gebruiken. 
+
+Zo zijn er Frameworks waar er weinig documentatie over te vinden is, zoals Ember. 
+Ook is Ember een perfect voorbeeld dat je niet al je tijd en energie wil stoppen in het leren van een specifiek Framework. Ember was vroeger een van de grotere Framework's, dat is tegenwoordig net even anders.
+
+Angular is een Framework wat helemaal compleet is, maar dat hoeft ook niet altijd goed te zijn. 
+
+Vue en React zijn de wat meer populairdere Frameworks. 
+
+Dus.. Welk Framework is het beste?
+Dat ligt helemaal aan de context. Laten we in dit geval de context nemen die wij als studenten hebben voor font-end applications. We hebben 2 weken de tijd om iets op te zetten en we hebben nog niet zoveel ervaring met Frameworks, welke kiezen we dan? 
+
+Omdat we nog niet zoveel ervaring hebben met Frameworks zou ik zeggen dat een groter communitie en Documentatie belangrijk is, dus Ember en Svelte vallen af. 
+Angular is wel wat bekender, maar voor een project zo klein als deze is Angular nogal overkill. 
+
+Naar mijn mening zijn vanuit een technisch perspectief React en Vue de beste keuzes. Er is veel goeie documentatie over te vinden, en het zijn vrij lichte Frameworks waar je extra moduler voor kan installeren. Maar wie is nou de grote winnaar als ik *echt* zou moeten kiezen?
+
+Als ik echt zou moeten kiezen zou ik de ethiek erbij betrekken. En dan gaat mijn keuze toch naar Vue. React is nu eenmaal van Facebook, en die heeft momenteel niet al de beste reputatie.
