@@ -1,8 +1,33 @@
 De afgelopen 2 weken waren een Rollercoaster. Persoonlijk vond ik de eerste dag het minst interessant. De hele dag braaf stil zitten op een stoel zitten en aandachtig naar een bom van informatie luisteren is niet me sterkste eigenschap (Met alle respect natuurlijk). Ik ben eigenlijk de afgelopen 2 weken nooit tevreden geweest met elk concept wat ik mogelijk kon bedenken. Toen ik DoodleItYourself had bedacht was ik zelf behoorlijk enthousiast, maar toen ik mijn idee aan Cindy pitchte merkte ik al gouw dat ze niet erg bewogen was van mijn idee. Dit heeft uiteindelijk wel een duik geslagen in het vertrouwen van mijn idee. 
 
-React vond ik wel tof om mee te werken. Ik begon een dag voor de oplevering eindelijk een beetje te begrijpen wat ik allemaal aan het doen was, dus het heeft me wel even gekost. Wat de klas allemaal met Sparql aan het doen was, was voor mij best wel hocus pocus ( En moet ik eerlijk toegeven dat ik het ook niet erg intresant vind ). 
+React vond ik wel tof om mee te werken. Ik begon een dag voor de oplevering eindelijk een beetje te begrijpen wat ik allemaal aan het doen was, dus het heeft me wel even gekost. Wat de klas allemaal met Sparql aan het doen was, was voor mij best wel hocus pocus ( En moet ik eerlijk toegeven dat ik het ook niet erg interessant vind ). 
 Al met al, wat vind ik er zelf van?
 
 Ik ben niet tevreden met het eindresultaat, ik denk dat ik er normaal gesproken meer uit zou kunnen halen, Maar ben ik wel tevreden met wat ik geleerd heb. Ik heb wel ontzettend veel nieuwe dingen geleerd en dat kan ik voor altijd in m'n zak steken. 
+
+
+## Dingen waar ik tegen aan liep. 
+### Props
+Props was voor mij in het begin moeilijk om te begrijpen. Nu snap ik dat, je dat kan gebruiken om iets aan je child mee te kunnen geven. 
+
+### Components
+Waar ik ook moeite mee had is wanneer je een component moet onderverdelen in kleinere components. Danny heeft mij de tip gegeven om alles gewoon in het groot te maken, en dan later alles weer in kleinere components te verdelen als dat handig is. Er zijn op het momenteel nog geen concrete afspraken over wat nou de ideale uitwerking is.
+
+### Lifecycles
+Wat ik nog niet begreep aan Lifecycles is hoe je variabelen kan gebruiken die al in een lifecycle staan. 
+
+stel je hebt 
+```
+ComponentDidMount(){
+ var hallo = "Ik ben een variabel";
+}
+```
+Ik wil hallo veranderen naar `hallo = "Hey hoe gaat het "`
+Hier liep ik op vast, ik probeerde namelijk de variabel vanuit een functie aan te passen. Maar de functie die zegt: "Die 'hallo' waar je het over hebt, die ken ik helemaal niet."
+
+De oplossing was eigenlijk makkelijk dan ik had gedacht. 
+Ik kan namelijk een andere lifecycle aanroepen. bijvoorbeeld `ComponentDidUpdate()` Die snapt de context van Hallo wel.
+
+
 
 
