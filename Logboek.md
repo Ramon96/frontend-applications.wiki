@@ -16,3 +16,6 @@ Na ziekte, en een herfst vakantie weer de draad opgepakt. Ik heb me bezig gehoud
 ## Woensdag 30/10
 Vandaag was een productieve dag. Met de hulp van Thomas is het me gelukt om de data te verkrijgen van het museum en om deze data in mijn project in de html te genereren. Ik heb er ook gelijk voor gezorgd dat mijn project gelijk onderverdeeld word in verschillende componenten zodat ik dit later niet alsnog moet refactoren.
 Ook link ik al door naar verschillende pagina's met behulp van react-router-dom. 
+
+## Donderdag 31/10
+Vandaag heb ik ontzettend veel geleerd. Ik ben vandaag een canvas board geintergreed en ik heb nu een beter begrip hoe lyfe-cycles werken binnen React. Ik heb vandaag ook Tomas kunnen helpen hoe je met React bepaalde functionaliteit kan doorspelen naar de parent en de child en heb ik tijdens dit process zelf ook een hele hoop geleerd. Ook ging er bij tomas was mis toen we samen onze websites probeerde te deployen. Uiteindlijk zat het probleem erin hoe Tomas zijn routes heeft opzet, en wederom hebben wij daar samen ook ontzettend veel van geleerd.
