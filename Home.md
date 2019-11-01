@@ -6,3 +6,12 @@ Aan de hand van deze uitleg moet de gebruiker dan een tekening maken op de manie
 De gebruiker kan zijn/haar werk opslaan en andere mensen kunnen dit kunst werk zien.
 
 Het doelgroep is gericht op kinderen tussen de 6 - 10 jaar, maar als de ouderen dit ook leuk vinden mogen ze gerust gebruik maken van de applicatie.
+
+## Concept Schermen
+![Home](https://github.com/Ramon96/frontend-applications/blob/master/documentation/img/Artboard%201-8.png?raw=true)
+
+![Doodling](https://github.com/Ramon96/frontend-applications/blob/master/documentation/img/Artboard%202-8.png?raw=true)
+
+![Doodle Finished](https://github.com/Ramon96/frontend-applications/blob/master/documentation/img/Artboard%203-8.png?raw=true)
+
+![Gallery](https://github.com/Ramon96/frontend-applications/blob/master/documentation/img/Artboard%204-8.png?raw=true)
