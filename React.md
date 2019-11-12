@@ -37,6 +37,9 @@ JSX representeert objecten.
 * Kost wat tijd om erin te komen.
 * Als je React leert, dan leer je React en geen Javascript. ( Als je Javascript vaardigheden scherp zijn kan je gemakkelijker andere frameworks leren )
 
+# Mijn ervaring met React
+Ik zelf vond het een hele fijne framework om mee te werken. Het kost ff wat tijd om in React te denken maar als je het eenmaal door hebt dat werkt het wel heel fijn en snel. Het meest fijne aan React vond ik dat je je logica over meerdere scripts verspreid en heel gemakkelijk informatie kan door geven aan andere script. Ook word React heel goed ondersteund en zijn er veel bronnen online die je kunnen helpen bij het leren van React.
+
 # Het Framwork Discussie
 op 31/10 hebben we met de klas een discussie gehad over frameworks
 Er zijn een aantal intressante punten naar boven gekomen.
