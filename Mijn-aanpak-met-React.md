@@ -44,7 +44,7 @@ Dat betekend dus dat als je naar home gaat dat je route moet zetten op `/`.
 Klinkt allemaal heel simpel ( En dat is het in principe ook ).
 Toch liep ik tegen een probleem aan, en dat is dat ik hij in elke route de home pagina inlaadt. 
 
-Waarom gebeurt dit? 
+#### Waarom gebeurt dit? 
 De route kijkt wanneer jou gegeven route voorkomt in de url. Dat betekend dat als jij een route maakt naar `/Doodle` Dat hij ook zou werken op `/Doodleskadfhasjdf` zolang het stukje `/Doodle` maar overeen komt. 
 Om dit op te lossen kan je **exact** gebruiken in route. Dit betekend dat het precies moet overeen komen met je definitie. Dat ziet er dan zo uit. 
 ```
