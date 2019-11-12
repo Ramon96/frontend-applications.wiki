@@ -1,1 +1,3 @@
-a
+Tijdens front-end applications werken wij met een groep studenten voor het volksmuseum aan een project. Het onderwerp en doelgroep van dit project mogen wij zelf bepalen. We krijgen voor dit project 2 weken de tijd.
+
+Tijdens dit project werken we in het volksmuseum in Leiden. Onze opdrachtgever Cindy gever is daar ook om ons op het goeie pad te kunnen sturen. Wanneer we er de behoeften voor hebben kunnen we gebruik maken van de musea om inspiratie op te doen. Ook hebben wij toegang tot de collectie van het volksmuseum en kunnen we daar vette concepten realiseerbaar maken. Ivo helpt ons dan ook bij het maken van Spaql query's zodat we op de gewenste manier de juiste data kunnen ophalen. Dan is het aan ons om deze data met code op te schonen en er een mooie visualisatie van te maken.
