@@ -22,5 +22,36 @@ Ik vind het fijn om code en styling gescheiden te houden. Als een developer de k
 Tof, maar dan kan je ook gewoon css gebruiken toch? 
 Dat kan zeker maar het mooie van Sass is dat ik Css veel leesbaarder en korter kan schrijven. Ik kan in een script een huis-style definiëren en in al mijn andere Sass bestanden includen. je kan gemakkelijk Sass inladen in een andere script en het word uit eindelijk in geheel Css script gecompiled.
 
-## De core
-De [App.js](https://github.com/Ramon96/frontend-applications/blob/master/src/App.js) is het core script. Dit is waar alleen een beetje samen komt. Hier importeer ik dan ook alle grote componenten. Het importeren van de componenten doe ik het liefs boven in me script zodat ik gemakkelijk kan zien wat ik kan importeren. 
+## De Core
+De [App.js](https://github.com/Ramon96/frontend-applications/blob/master/src/App.js) is het core script. Dit is waar alleen een beetje samen komt. Hier importeer ik dan ook alle grote componenten. Het importeren van de componenten doe ik het liefs boven in me script zodat ik gemakkelijk kan zien wat ik kan importeren (Ik vind het dan ook fijn om de functie's en klassen dan onderin me script te exporten.) 
+
+Dat ziet er dan zo uit.
+```
+import React, { Component } from 'react';
+import { BrowserRouter as Router, Route } from 'react-router-dom';
+import Header from './components/layout/Header';
+import Home from './components/page/home';
+import Doodle from './components/page/doodle';
+import Done from './components/page/done';
+import './static/App.css';
+```
+In het voorbeeld hierboven laad ik React in, de nodige componenten, Css en een module genaamd [react-router](https://www.npmjs.com/package/react-router). 
+
+### Routes
+In App.js zet ik dan ook mijn Routes op. 
+Dat bekend dat als ik bijvoorbeeld het pad naar `/Doodle` meegeef dat hij dan de juiste component inlaadt. 
+Dat betekend dus dat als je naar home gaat dat je route moet zetten op `/`.
+Klinkt allemaal heel simpel ( En dat is het in principe ook ).
+Toch liep ik tegen een probleem aan, en dat is dat ik hij in elke route de home pagina inlaadt. 
+
+Waarom gebeurt dit? 
+De route kijkt wanneer jou gegeven route voorkomt in de url. Dat betekend dat als jij een route maakt naar `/Doodle` Dat hij ook zou werken op `/Doodleskadfhasjdf` zolang het stukje `/Doodle` maar overeen komt. 
+Om dit op te lossen kan je **exact** gebruiken in route. Dit betekend dat het precies moet overeen komen met je definitie. Dat ziet er dan zo uit. 
+```
+      <Router basename={this.url}>
+        <Header />
+        <Route exact path='/' component = { Home }></Route>
+        <Route path='/doodle' component={ Doodle }></Route>
+        <Route path='/done' component={ Done }></Route>
+      </Router>
+```
