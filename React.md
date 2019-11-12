@@ -2,6 +2,8 @@
 React is een lightweight framework gebouwd door Facebook. 
 Een framework is een voorgeschreven collectie van javascript die een programmeur kan gebruiken om web applicaties te kunnen bouwen. 
 
+## Door wie is React gebouwd
+React is door facebook gebouwd. Wij mogen React gebruiken zoals die nu is. Omdat React gebouwd is door facebook zijn er veel ethische standpunten of we nou wel of niet React zouden moeten gebruiken. 
 
 ## Components
 Het mooie van React is dat je component based kan werken. Dit houdt in dat je je code in losse stukken kan verdelen. Je kan de logica onderscheiden met wat er gerenderd moet worden. Ook kan je dankzij components gemakkelijk je code hergebruiken. 
@@ -20,7 +22,7 @@ JSX word uiteindelijk gecompileerd naar javascript. Dit houdt dus in dat je cond
 JSX representeert objecten. 
 
 
-## De voordelen van React
+# De voordelen van React
 * Snelle rendering
 * Gestructureerder code
 * Je kan je componenten makkelijk hergebruiken
@@ -30,7 +32,7 @@ JSX representeert objecten.
 * Het is makkelijk om je project te starten met React ( npx create-react-app )
 * Het is makkelijk om je project te builden 
  
-## De nadelen van React
+# De nadelen van React
 * React bestaat over 10 jaar misschien niet meer.
 * Kost wat tijd om erin te komen.
 * Als je React leert, dan leer je React en geen Javascript. ( Als je Javascript vaardigheden scherp zijn kan je gemakkelijker andere frameworks leren )
