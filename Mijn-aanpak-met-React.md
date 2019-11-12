@@ -21,3 +21,6 @@ Ik vind het fijn om code en styling gescheiden te houden. Als een developer de k
 
 Tof, maar dan kan je ook gewoon css gebruiken toch? 
 Dat kan zeker maar het mooie van Sass is dat ik Css veel leesbaarder en korter kan schrijven. Ik kan in een script een huis-style definiëren en in al mijn andere Sass bestanden includen. je kan gemakkelijk Sass inladen in een andere script en het word uit eindelijk in geheel Css script gecompiled.
+
+## De core
+De [App.js](https://github.com/Ramon96/frontend-applications/blob/master/src/App.js) is het core script. Dit is waar alleen een beetje samen komt. Hier importeer ik dan ook alle grote componenten. Het importeren van de componenten doe ik het liefs boven in me script zodat ik gemakkelijk kan zien wat ik kan importeren. 
