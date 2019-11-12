@@ -22,4 +22,4 @@ Wanneer de kinderen klaar zijn met hun kunst werk krijgen ze te zie hoe het oors
 
 ![Gallery](https://github.com/Ramon96/frontend-applications/blob/master/documentation/img/Artboard%204-8.png?raw=true)
 
-Een leuke *Could Have* is als hun kunst werk in een galerij word opgeslagen. Dan kunnen de kinderen ook nog eens van elkaar leren.
+Een leuke **Could Have** is als hun kunst werk in een galerij word opgeslagen. Dan kunnen de kinderen ook nog eens van elkaar leren.
