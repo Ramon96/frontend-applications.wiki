@@ -1,3 +1,14 @@
+# Frameworks
+Een framework is een hulpmiddel bij het maken van complexe website's of applicatie's. 
+
+## Redenen om voor een framework te kiezen
+Wanneer je een web applicatie maakt die dynamisch moet zijn kan je ervoor kiezen om een framework in te zetten. Een framework kan de inhoud dynamisch inladen waardoor de on the fly veranderingen kan waarnemen. Je hoeft dan ook niet van pagina te veranderen of de pagina te herladen om de veranderingen te kunnen zien. Een framework kan de content updaten die daadwerkelijk veranderd is. 
+
+Nu is het natuurlijk mogelijk dat je zoiets zonder framework na zou kunnen maken, het is uiteindlijk nog steeds javascript. Dat zou het principe voor het kiezen van een framework ontnemen. Je kiest voor een framework om tijd te besparen en niet te verliezen.
+
+## Framework way to go?
+Een applicatie zonder een framework is niet perse een slechte applicatie. Wat belangrijk is dat je er goed over na gedacht hebt of een framework binnen je huidige project nodig is. En als je ervoor kiest om een framework in te zetten is de gedachte belangrijk waarom je dan voor een gegeven framework hebt gekozen. Elk framework komt met zijn eigen voor en nadelen en het is jou taak als programmeur om daar de juiste keuze in te maken.
+
 # Wat is React
 React is een lightweight framework gebouwd door Facebook. 
 Een framework is een voorgeschreven collectie van javascript die een programmeur kan gebruiken om web applicaties te kunnen bouwen. 
@@ -20,7 +31,6 @@ Jsx in react is niet verplicht. De meeste mensen kiezen ervoor om met JSX te wer
 JSX word uiteindelijk gecompileerd naar javascript. Dit houdt dus in dat je conditionele logica kan gebruiken binnen jsx
 
 JSX representeert objecten. 
-
 
 # De voordelen van React
 * Snelle rendering
@@ -64,13 +74,3 @@ Naar mijn mening zijn vanuit een technisch perspectief React en Vue de beste keu
 
 Als ik echt zou moeten kiezen zou ik de ethiek erbij betrekken. En dan gaat mijn keuze toch naar Vue. React is nu eenmaal van Facebook, en die heeft momenteel niet al de beste reputatie.
 
-# Frameworks
-Een framework is een hulpmiddel bij het maken van complexe website's of applicatie's. 
-
-## Redenen om voor een framework te kiezen
-Wanneer je een web applicatie maakt die dynamisch moet zijn kan je ervoor kiezen om een framework in te zetten. Een framework kan de inhoud dynamisch inladen waardoor de on the fly veranderingen kan waarnemen. Je hoeft dan ook niet van pagina te veranderen of de pagina te herladen om de veranderingen te kunnen zien. Een framework kan de content updaten die daadwerkelijk veranderd is. 
-
-Nu is het natuurlijk mogelijk dat je zoiets zonder framework na zou kunnen maken, het is uiteindlijk nog steeds javascript. Dat zou het principe voor het kiezen van een framework ontnemen. Je kiest voor een framework om tijd te besparen en niet te verliezen.
-
-## Framework way to go?
-Een applicatie zonder een framework is niet perse een slechte applicatie. Wat belangrijk is dat je er goed over na gedacht hebt of een framework binnen je huidige project nodig is. En als je ervoor kiest om een framework in te zetten is de gedachte belangrijk waarom je dan voor een gegeven framework hebt gekozen. Elk framework komt met zijn eigen voor en nadelen en het is jou taak als programmeur om daar de juiste keuze in te maken.
