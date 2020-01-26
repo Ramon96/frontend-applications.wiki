@@ -8,7 +8,8 @@ Ik ben erg tevreden met het concept, maar hij kon wel een itteratie gebruiken.
 
 Ik heb daarom het social media aspect geschapt. Social media is niet iets wat voor kinderen bedoelt is. Ik heb me meer gefocused op het tekenen (Het ware core van het concept) en hoe ik deze experience het beste zou kunnen verbeteren.
 
-Ik heb voor mijzelf een lijstje opgesteld waar ik per punt naartoe werkte.
+Ik ben begonnen met het redesignen van de concept in illustrator. Ik heb gekeken naar het design wat mijn applicatie nodig heeft en dit in kleinere taken verdeeld doormiddel van een lijtje.
+
 Dit is hoe het lijstje eruit zag.
 
 ```markdown
@@ -35,3 +36,4 @@ Todo
 [x] Zorg ervoor dat je niet verder kan tekenen als de gebruiker op het resultaten scherm zit.
 [ ] bonus: Zorg ervoor dat de hele site responsive is
 ```
+Ik heb het lijstje een logische volgorde gegeven die ik punt voor punt heb opgelost.
