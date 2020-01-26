@@ -20,7 +20,7 @@ React kan vanuit zich zelf al bepaalde style's hanteren. Waarom kies ik ervan da
 Ik vind het fijn om code en styling gescheiden te houden. Als een developer de kleur van een knop wilt veranderen wil ik niet dat die persoon door alle componenten moet zoeken om een kleur te veranderen. Ook is het zo dat als een developer geen React kan hij nog wel de styling kan aanpassen. Ik zou dus iemand kunnen aanwijzen om de styling te verzorgen. Ik houdt het werk gescheiden. 
 
 Tof, maar dan kan je ook gewoon css gebruiken toch? 
-Dat kan zeker maar het mooie van Sass is dat ik Css veel leesbaarder en korter kan schrijven. Ik kan in een script een huis-style definiëren en in al mijn andere Sass bestanden includen. je kan gemakkelijk Sass inladen in een andere script en het word uit eindelijk in geheel Css script gecompiled.
+Dat kan zeker maar het mooie van Sass is dat ik Css veel leesbaarder en korter kan schrijven. Ik kan in een script een huis-style definiëren en in al mijn andere Sass bestanden includen. je kan gemakkelijk Sass inladen in een andere script en het word uit eindelijk in geheel Css script gecompiled. Kortom ik kan sass een gewenste logica meegeven waardoor ik me niet al teveel druk hoef te maken om de huisstyle
 
 ## De Core
 De [App.js](https://github.com/Ramon96/frontend-applications/blob/master/src/App.js) is het core script. Dit is waar alleen een beetje samen komt. Hier importeer ik dan ook alle grote componenten. Het importeren van de componenten doe ik het liefs boven in me script zodat ik gemakkelijk kan zien wat ik kan importeren (Ik vind het dan ook fijn om de functie's en klassen dan onderin me script te exporten.) 
@@ -32,7 +32,6 @@ import { BrowserRouter as Router, Route } from 'react-router-dom';
 import Header from './components/layout/Header';
 import Home from './components/page/home';
 import Doodle from './components/page/doodle';
-import Done from './components/page/done';
 import './static/App.css';
 ```
 In het voorbeeld hierboven laad ik React in, de nodige componenten, Css en een module genaamd [react-router](https://www.npmjs.com/package/react-router). 
@@ -52,7 +51,6 @@ Om dit op te lossen kan je **exact** gebruiken in route. Dit betekend dat het pr
         <Header />
         <Route exact path='/' component = { Home }></Route>
         <Route path='/doodle' component={ Doodle }></Route>
-        <Route path='/done' component={ Done }></Route>
       </Router>
 ```
 
