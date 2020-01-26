@@ -1,4 +1,4 @@
-Inhoudsopgave\
+# Inhoudsopgave
 [1.0 Introductie](https://github.com/Ramon96/frontend-applications/wiki/1.0-Introductie)\
 [1.1 Het concept](https://github.com/Ramon96/frontend-applications/wiki/1.1-Het-Concept)\
 [1.2 Algemene reflectie](https://github.com/Ramon96/frontend-applications/wiki/1.1-Het-Concept)\
